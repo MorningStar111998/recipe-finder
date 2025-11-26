@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe finder</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="shortcut icon"
+      href="assets/chapeau-de-cuisinier.png"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="container-fluid">
+      <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container-fluid">
+          <a
+            href="/"
+            class="navbar-brand d-flex justify-content-center align-items-center gap-1"
+          >
+            <img
+              src="assets/chapeau-de-cuisinier.png"
+              width="35"
+              height="35"
+              alt="logo Dishly"
+              class="d-inline-block align-text-top"
+            />
+            <span class="brand-name">Dish<span class="pink">ly</span></span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto menu">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="/">Home</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#">About</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="hero" class="container-fluid">
+        <div class="hero-container bg-light">
+          <div class="hero-text">
+            <h1 class="hero-slogan">
+              Cook <span class="pink">Smarter</span> <br />
+              Eat <span class="pink">Better</span>
+            </h1>
+            <p class="hero-description text-secondary">
+              Stop stressing over dinner. Dishly connects you<br />
+              with thousands of delicious, user-rated recipes <br />
+              and step-by-step guides for cooks of every skill level.
+            </p>
+          </div>
+          <div class="hero-buttons">
+            <a class="btn btn-dark rounded rounded-pill" href="#recipes"
+              >Explore Recipes</a
+            >
+            <a class="btn btn-light rounded rounded-pill" href="#"
+              >Get Our Mobile App</a
+            >
+          </div>
+        </div>
+      </section>
+      <section
+        id="recipes"
+        class="container d-flex flex-column justify-content-center align-items-center"
+      >
+        <h1 class="text-center">
+          Become a true <span class="pink">chef</span> <br />
+          with our recipes
+        </h1>
+        <p class="text-secondary fw-normal">
+          We are a home to a variety of recipes worldwide for you to learn
+        </p>
+        <div class="recipes-container">
+          <div class="recipes-filter-seearch">
+            <div class="search">
+              <label for="search" class="form-control visually-hidden"
+                >Search</label
+              >
+              <input
+                id="search"
+                type="search"
+                class="form-control"
+                placeholder="Search recipes..."
+              />
+              <button id="searchButton" type="button" class="btn btn-dark" >
+                <i class="fa fa-search"></i>
+              </button>
+            </div>
+            <div class="filters">
+              <label for="vegetarian-filter"> Vegetarian only</label>
+              <input type="checkbox" name="vegetarian-filter" id="vegetarian-filter">
+            </div>
+          </div>
+          <div class="recipes-grid d-grid">
+            
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script src="index.js"></script>
+    
+  </body>
+</html>

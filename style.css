@@ -1,0 +1,146 @@
+:root {
+  --primary-color: #e65d60;
+  --secondary-color: #9648ff;
+}
+
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+/* Global  */
+
+/* Header  */
+.brand-name {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 2rem;
+}
+.pink {
+  color: var(--primary-color);
+}
+
+ul.menu li {
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Hero Section  */
+section#hero {
+  height: 100%;
+  height: 60vh;
+
+
+}
+
+.hero-container {
+  background: linear-gradient(to right, rgb(240, 239, 239) 30%, rgba(0, 0, 0, 0)), url("assets/pexels-ella-olsson-572949-1640770.jpg");
+  background-position: center;
+  background-size: cover;
+
+  border-radius: 12px;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 4rem;
+
+
+}
+
+.hero-text{
+    color: black;
+    width: 50%;
+}
+
+.hero-slogan{
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-buttons a.btn{
+    box-shadow: 1px 1px 5px rgb(109, 109, 109);
+    font-size: 14px;
+}
+
+
+/* Recipes  */
+section#recipes{
+padding-top: 4rem;
+}
+
+div.search{
+    display: flex;
+    gap: 1rem;
+}
+
+.recipes-container{
+    width: 100%;
+}
+
+.recipes-filter-seearch{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 1rem;
+}
+
+.recipes-filter-seearch .filters{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.recipes-grid{
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 1rem 0;
+}
+
+.recipe-item{
+border-radius: 8px;
+box-shadow: 2px 2px 3px #aaaaaa;
+
+display: flex;
+flex-direction: column;
+justify-content: start;
+align-items: center;
+
+gap: 1rem;
+
+transition: all 0.2s ease;
+overflow: hidden;
+}
+
+.recipe-item:hover{
+  transform: translate(2px, 2px) scale(1.05);
+}
+
+.recipe-item .recipe-thumbnail{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.recipe-item .recipe-title{
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  text-align: center;
+}
